@@ -14,23 +14,23 @@ td:first-child{font-weight:700;background:#123e39;color:white}
 td:before{content:attr(data-day);display:block;font-size:13px}
 td:last-child:after{content:" minutes running"}label{min-height:32px}
 }</style>
-<header><button onclick="window.print()">Print plan</button><small>DEC 14, 2026 – JAN 24, 2027</small><h1>Build endurance, keep strength</h1><p>Three lifts · Three runs · Saturday off</p></header>
+<header><button onclick="window.print()">Print plan</button><small>DEC 14, 2026 – JAN 24, 2027</small><h1>Build endurance, keep strength</h1><p>Three lifts · Three runs · Saturday off</p></header><footer style="margin-top:12px"><a href="Strength.html">Explore the Garmin dashboard →</a></footer>
 <section><h2>Weekly checklist</h2><p class="hint">Dates are Mondays. Run times are in minutes and include warm-up and cooldown. Check off completed workouts in this browser.</p>
 <div class="scroll"><table><thead><tr><th>Week of</th><th>Mon</th><th>Tue · quality</th><th>Wed</th><th>Thu · easy</th><th>Fri</th><th>Sat</th><th>Sun · easy</th><th>Run min</th></tr></thead><tbody id="weeks"></tbody></table></div>
 <p><b>Tuesday</b> · Start with 10 easy minutes. Run the listed repeats at a controlled tempo with 2 minutes of easy jogging or walking between efforts. Cool down for 10 minutes. Week 4 is entirely easy.</p>
-<p><b>Thursday and Sunday</b> · Run at a conversational effort. Slow down on hills. Sunday can stay at 55 minutes when time is tight.</p></section>
+<p><b>Thursday and Sunday</b> · Run at a conversational effort. Your recent easy runs often fall around 125–135 bpm. Slow down on hills. Sunday can stay at 55 minutes when time is tight.</p></section>
 <h2>Strength sessions · working sets</h2>
 <div class="lifts">
 <section><h3>Mon · Pull · 40–45 min</h3><ul><li>Pull-ups · 3 × 8–10</li><li>Seated cable row · 3 × 8–10</li><li>Face pull · 2 × 15–20</li><li>Dumbbell curl · 2 × 8–12</li><li>Farmer’s carry · 2 × 40–60 sec</li></ul><p class="hint">Use the same row machine for comparisons. Keep your legs fresh for Tuesday.</p></section>
-<section><h3>Wed · Push · 45–55 min</h3><ul><li>Smith bench · 3 × 6–8</li><li>Incline Smith press · 2 × 6–10</li><li>Overhead press · 2 × 6–10</li><li>Lateral raise · 2 × 12–15</li><li>Rope pressdown · 2 × 10–12</li><li>Side plank · 2 × 30–45 sec/side</li></ul><p class="hint">Choose a bench load that keeps the last rep smooth and controlled.</p></section>
-<section><h3>Fri · Lower · 45–55 min</h3><ul><li>Trap-bar deadlift · 3 × 6–8</li><li>Leg press · 3 × 8–10</li><li>Bulgarian split squat · 2 × 8/leg</li><li>Leg curl · 2 × 10–12</li><li>Optional hip abduction · 2 × 12–15</li></ul><p class="hint">Keep two good reps in reserve on deadlifts and split squats.</p></section>
+<section><h3>Wed · Push · 45–55 min</h3><ul><li>Smith bench · 3 × 6–8</li><li>Incline Smith press · 2 × 6–10</li><li>Overhead press · 2 × 6–10</li><li>Lateral raise · 2 × 12–15</li><li>Rope pressdown · 2 × 10–12</li><li>Side plank · 2 × 30–45 sec/side</li></ul><p class="hint">Start near 240 lb on your usual flat bench machine if the reps stay controlled.</p></section>
+<section><h3>Fri · Lower · 45–55 min</h3><ul><li>Trap-bar deadlift · 3 × 6–8</li><li>Leg press · 3 × 8–10</li><li>Bulgarian split squat · 2 × 8/leg</li><li>Leg curl · 2 × 10–12</li><li>Optional hip abduction · 2 × 12–15</li></ul><p class="hint">Recent loads were 235 lb on the trap bar, 347 lb on your leg press and 30 lb per hand for split squats.</p></section>
 </div>
 <section><h2>Adjust the week</h2>
 <p>Allow 5–8 minutes for warm-up and lighter practice sets. Rest 2–3 minutes on heavy lifts and 60–90 seconds on accessories. Leave about two good reps in reserve. Increase the load by the smallest increment after two sessions at the top of the range with good form.</p>
 <p><b>Week 4</b> · Drop one set from each exercise. Resume in week 5 if recovered. If fatigue persists, repeat a comfortable week.</p>
 <p><b>Short on time?</b> Keep the first three lifts. For a 30-minute Tuesday, do 10 easy, 10 steady, 10 easy. Skip missed volume. Keep Saturday free.</p>
-<p><b>Progress check</b> · Repeat the same Thursday route and compare the middle 20 minutes at the same easy effort in weeks 1–2 and 5–6. Track load, reps and effort on bench, trap bar and pull-ups.</p></section>
-<footer><p class="hint" id="status">Checkmarks are saved locally in this browser.</p></footer>
+<p><b>Progress check</b> · Repeat the same Thursday route and compare the middle 20 minutes around 130 bpm in weeks 1–2 and 5–6. Track load, reps and effort on bench, trap bar and pull-ups.</p></section>
+<footer><p class="hint" id="status">Checkmarks are saved locally in this browser. <a href="Strength.html">Open training dashboard</a></p></footer>
 <script>
 const plan=[['Dec 14','2 × 8',38,35,55],['Dec 21','2 × 8',38,40,55],['Dec 28','3 × 6',42,40,60],['Jan 4','Easy',35,35,50],['Jan 11','3 × 6',42,45,60],['Jan 18','3 × 6',42,45,65]];
 plan.forEach(([date,work,tue,thu,sun],i)=>{
